@@ -277,9 +277,11 @@ Widget propertyTourTab() {
       color: Colors.grey.shade200,
       borderRadius: BorderRadius.circular(10),
     ),
-    child: PropertyVideoPlayer(
-      videoUrl:
-          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNoxNEmp1dfZhrCY-KLLvRk_nmV12Tle5cMpX32tgG8_oYrOfjq7MbPw&s",
+    child: Center(
+      child: PropertyVideoPlayer(
+        videoUrl:
+            "https://media.istockphoto.com/id/1972468406/video/aerial-drone-shot-of-building-construction-finished-with-vfx-city-real-estate-development.mp4?s=mp4-640x640-is&k=20&c=_xIqR1JeNWTkEbMp_36rqkJgINbhLuV3zEu8YE6FDis=",
+      ),
     ),
   );
 }
