@@ -9,7 +9,11 @@ class SplashScreenView extends GetView<SplashScreenController> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: const Center(child: Text('ANTILA', style: TextStyle(fontSize: 48))),
+      appBar: AppBar(
+        elevation: 0,
+      
+      ),
+      body: Center(child: Image.asset("assets/icons/dsrlogo.png", height: 400)),
     );
   }
 }

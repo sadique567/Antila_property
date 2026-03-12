@@ -1,5 +1,5 @@
-import 'package:antila/app/modules/home/views/sliderImg.dart';
-import 'package:antila/app/routes/app_pages.dart';
+import 'package:dhanraj/app/modules/home/views/sliderImg.dart';
+import 'package:dhanraj/app/routes/app_pages.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:carousel_slider/carousel_slider.dart';

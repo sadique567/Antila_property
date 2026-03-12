@@ -1,5 +1,5 @@
-import 'package:antila/app/modules/home/views/sliderImg.dart';
-import 'package:antila/app/util/propertyVideoPlayer.dart';
+import 'package:dhanraj/app/modules/home/views/sliderImg.dart';
+import 'package:dhanraj/app/util/propertyVideoPlayer.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 

@@ -1,4 +1,4 @@
-import 'package:antila/app/routes/app_pages.dart';
+import 'package:dhanraj/app/routes/app_pages.dart';
 import 'package:get/get.dart';
 
 class SplashScreenController extends GetxController {

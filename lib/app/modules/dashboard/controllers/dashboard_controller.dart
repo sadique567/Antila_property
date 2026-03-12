@@ -1,6 +1,6 @@
-import 'package:antila/app/modules/aboutus/views/aboutus_view.dart';
-import 'package:antila/app/modules/gallary/views/gallary_view.dart';
-import 'package:antila/app/modules/home/views/home_view.dart';
+import 'package:dhanraj/app/modules/aboutus/views/aboutus_view.dart';
+import 'package:dhanraj/app/modules/gallary/views/gallary_view.dart';
+import 'package:dhanraj/app/modules/home/views/home_view.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
